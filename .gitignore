@@ -1,0 +1,12 @@
+# Virtuelno okruzenje
+.venv/
+
+# Jupyter privremene kopije
+.ipynb_checkpoints/
+
+# Python kes
+__pycache__/
+*.pyc
+
+# Podesavanja editora
+.vscode/
